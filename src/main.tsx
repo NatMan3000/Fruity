@@ -1,6 +1,6 @@
 import './pwa-update'
 
-// Stale-chunk recovery (~/.claude/reference/pwa/mobile-pwa-standard.md): after a deploy, a page still
+// Stale-chunk recovery (~/.claude/kb/pwa/mobile-pwa-standard.md): after a deploy, a page still
 // running the old build can ask for a lazy chunk (3D, quiz, cafe, cook) that the new deploy deleted.
 // Reload once to pick up the new build; the 10 s guard stops a reload loop if the chunk is really gone.
 window.addEventListener('vite:preloadError', event => {
