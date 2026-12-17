@@ -17,7 +17,7 @@ A simple PWA for quick fruit seasonality reference in Australia. Shows which fru
 
 ## Project History
 
-`TIMELINE.md`: grep on demand; `open-threads.md`: surfaced at session start
+`TIMELINE.md`: grep on demand; open work: the Cluster Kanban, named at session start
 
 ---
 
